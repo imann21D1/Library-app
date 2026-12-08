@@ -10,8 +10,8 @@
 
 ## 🔗 Посилання
 
-- **Розгорнутий застосунок:** https://ВАШ-ПРОЄКТ.vercel.app
-- **Репозиторій:** https://github.com/ВАШ-ЛОГІН/library-app
+- **Розгорнутий застосунок:** https://library-app-brown.vercel.app
+- **Репозиторій:** https://github.com/imann21D1/Library-app
 
 ## ✨ Функціонал
 
@@ -80,8 +80,8 @@ src/
 
 1. Клонувати репозиторій:
    ```bash
-   git clone https://github.com/ВАШ-ЛОГІН/library-app.git
-   cd library-app
+   git clone https://github.com/imann21D1/Library-app.git
+   cd Library-app
    ```
 2. Встановити залежності:
    ```bash
